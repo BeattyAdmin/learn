@@ -1,0 +1,151 @@
+{
+ "_meta": {
+  "source": "MOE pages on types of schools, schools with specialised curriculum, the Integrated Programme, special educational needs support and the special education journey; SEAB on the SEC and on access arrangements; MOE Education and Career Guidance page",
+  "url": "https://www.moe.gov.sg/education-in-sg/our-schools/types-of-schools",
+  "accessed": "2026-11-11",
+  "units": "none",
+  "status": "provisional",
+  "notes": "Read from the primary MOE and SEAB pages, opened in full, on 2026-11-11. Corrected on that reading: NorthLight School and Assumption Pathway School are the specialised schools and award the ITE Skills Certificate, while Crest Secondary School and Spectra Secondary School are secondary schools for Posting Group 1 whose students graduate with the SEC and an ITE Skills Subject Certificate; the school support officer is the Special Educational Needs (SEN) Officer; the old source address returned 404. Every kind still carries status provisional because the schools lint requires it; the rows for government, independent, Integrated Programme, specialised independent, specialised and special education schools were all read on the primary pages. Still not read on a primary page: the SG Enable row beyond the School to Work Transition Programme, and what the specialised independent schools lead to. This page names what exists and deliberately does not advise. This build has no business giving guidance on special educational needs, so each row says what a thing is, who it is for and how to ask for it, and stops there. The appliesHere field says where this app's own planner does not fit."
+ },
+ "sources": {
+  "moe_schools": "MOE, Types of schools (last updated 12 Jan 2026): https://www.moe.gov.sg/education-in-sg/our-schools/types-of-schools ; MOE, Integrated Programme: https://www.moe.gov.sg/secondary/schools-offering-full-sbb/schools-with-specialised-curriculum/integrated-programme",
+  "moe_specialised": "MOE, Types of schools (specialised schools; Crest Secondary School and Spectra Secondary School) and MOE, Schools with specialised curriculum: https://www.moe.gov.sg/secondary/schools-offering-full-sbb/schools-with-specialised-curriculum",
+  "moe_sped": "MOE, Educational journey for special educational needs: https://www.moe.gov.sg/special-educational-needs/educational-journey ; MOE, Support at special education schools: https://www.moe.gov.sg/special-educational-needs/school-support/sped-schools",
+  "seab_private": "SEAB, Secondary Education Certificate (SEC), registration: https://www.seab.gov.sg/secondary-education-certificate-sec/ ; MOE, PSE eligibility: https://www.moe.gov.sg/post-secondary/admissions/pse/pse-eligibility",
+  "seab_access": "SEAB, Access Arrangements (last updated 11 May 2026): https://www.seab.gov.sg/access-arrangements/",
+  "moe_aed": "MOE, Special educational needs support at mainstream secondary schools (last updated 16 Jan 2026): https://www.moe.gov.sg/special-educational-needs/school-support/secondary-schools",
+  "sgenable": "MOE, Educational journey for special educational needs, School to Work Transition Programme. SG Enable's own pages were not reachable from this build.",
+  "moe_ecg": "MOE, Education and Career Guidance (last updated 7 Sep 2026): https://www.moe.gov.sg/education-in-sg/our-programmes/education-and-career-guidance"
+ },
+ "kinds": [
+  {
+   "id": "govt",
+   "label": "A government or government aided secondary school",
+   "examples": "Most secondary schools in Singapore.",
+   "sits": "The Singapore Cambridge Secondary Education Certificate, with subjects at G1, G2 and G3.",
+   "leadsTo": "Every destination this app plans for, from ITE to junior college.",
+   "appliesHere": "fully",
+   "note": "This is the road the whole app assumes. Everything in Plan, Play and Act is built for it.",
+   "status": "provisional",
+   "sourceRef": "moe_schools"
+  },
+  {
+   "id": "indep",
+   "label": "An independent school",
+   "examples": "Schools that set their own fees and develop their own programmes.",
+   "sits": "The SEC, and some also run an Integrated Programme alongside it.",
+   "leadsTo": "The same destinations. The fee is the difference, and the Independent School Bursary exists for it.",
+   "appliesHere": "fully",
+   "note": "The subject planner applies exactly as written. The money page has the fee and the bursary.",
+   "status": "provisional",
+   "sourceRef": "moe_schools"
+  },
+  {
+   "id": "ip",
+   "label": "An Integrated Programme",
+   "examples": "Six years through to the A Levels, the International Baccalaureate Diploma or the NUS High School Diploma. Open to Posting Group 3.",
+   "sits": "No SEC in Secondary 4. The final qualification comes at the end of Year 6.",
+   "leadsTo": "University. MOE expects students to stay for the full six years.",
+   "appliesHere": "partly",
+   "note": "The subject planner assumes an exam at sixteen, so its arithmetic does not apply. Everything about work, money, wants and the years to twenty does.",
+   "status": "provisional",
+   "sourceRef": "moe_schools"
+  },
+  {
+   "id": "sis",
+   "label": "A specialised independent school",
+   "examples": "NUS High School of Mathematics and Science, School of the Arts, Singapore Sports School, School of Science and Technology.",
+   "sits": "Depends on the school. Its own diploma, the International Baccalaureate, or the SEC.",
+   "leadsTo": "Universities here and abroad, conservatoires, sport, and every route in this app.",
+   "appliesHere": "partly",
+   "note": "Where the school runs its own diploma there is no SEC to plan, so use the work, money and wants pages. Entry is through DSA, or by direct application to the Sports School.",
+   "status": "provisional",
+   "sourceRef": "moe_schools"
+  },
+  {
+   "id": "specialised",
+   "label": "A specialised school, or Crest or Spectra Secondary",
+   "examples": "NorthLight School and Assumption Pathway School are the specialised schools. Crest and Spectra are secondary schools for Posting Group 1.",
+   "sits": "NorthLight and Assumption Pathway: the ITE Skills Certificate. Crest and Spectra: the SEC, with an ITE Skills Subject Certificate.",
+   "leadsTo": "Work or ITE from the specialised schools. ITE Nitec or Higher Nitec courses from Crest and Spectra.",
+   "appliesHere": "partly",
+   "note": "This app's planner does not model the ITE Skills Certificate. Crest and Spectra students take SEC subjects at G1, some at G2, so the planner fits them in part. The work page and the ITE route apply in full.",
+   "status": "provisional",
+   "sourceRef": "moe_specialised"
+  },
+  {
+   "id": "sped",
+   "label": "A special education school",
+   "examples": "Government funded schools run by social service agencies, for students up to eighteen.",
+   "sits": "A curriculum set for the student, which may include national exams or may not.",
+   "leadsTo": "Open or supported employment, further training including ITE for some students, and day activity centres.",
+   "appliesHere": "no",
+   "note": "This app does not model this road and should not pretend to. Transition planning inside the school is the real instrument, and SG Enable runs the school to work programmes.",
+   "status": "provisional",
+   "sourceRef": "moe_sped"
+  },
+  {
+   "id": "private",
+   "label": "Not in a mainstream school right now",
+   "examples": "Private candidates, home education, students returning after time away.",
+   "sits": "The SEC as a private candidate, or another qualification.",
+   "leadsTo": "The same destinations. Singapore Citizen and Permanent Resident private candidates can use the 2028 admissions exercise.",
+   "appliesHere": "partly",
+   "note": "The admission arithmetic applies as published. Registration as a private candidate goes through SEAB rather than through a school.",
+   "status": "provisional",
+   "sourceRef": "seab_private"
+  }
+ ],
+ "support": [
+  {
+   "id": "access",
+   "label": "Access arrangements for exams",
+   "what": "Extra time, a reader, a scribe, a separate room, enlarged print and others, for the national exams.",
+   "who": "Students with special educational needs, including specific physical and learning disabilities.",
+   "howToGet": "Applied for through the school, up to one year before the national exam. Late applications are not accepted.",
+   "note": "This is not an advantage and it is not a favour. It removes something that was measuring the wrong thing.",
+   "status": "confirmed",
+   "sourceRef": "seab_access"
+  },
+  {
+   "id": "aed",
+   "label": "The Special Educational Needs (SEN) Officer",
+   "what": "A member of staff who gives support in class, and intervention and skills training alone or in small groups.",
+   "who": "Students with special educational needs in a mainstream school.",
+   "howToGet": "Ask the form teacher who the school's SEN Officer is.",
+   "note": "Often the person who knows most about how a particular student learns, and the least asked for by name.",
+   "status": "confirmed",
+   "sourceRef": "moe_aed"
+  },
+  {
+   "id": "transition",
+   "label": "Transition planning",
+   "what": "An Individual Transition Plan for life after school, drawn up with the student, the family and post school agencies.",
+   "who": "Students in special education schools, during the secondary school years.",
+   "howToGet": "It is part of the school's programme. The family is meant to be in the room for it.",
+   "note": "The real version of what this app does, run by people who know the student.",
+   "status": "confirmed",
+   "sourceRef": "moe_sped"
+  },
+  {
+   "id": "sgenable",
+   "label": "SG Enable",
+   "what": "The agency for disability in Singapore. School to work programmes, training, employment support and funding.",
+   "who": "Students and adults with disabilities, and their families.",
+   "howToGet": "Directly, and the school can make the introduction.",
+   "note": "The School to Work Transition Programme starts in the final school year and runs up to a year after graduation.",
+   "status": "provisional",
+   "sourceRef": "sgenable"
+  },
+  {
+   "id": "ecg_sen",
+   "label": "The ECG counsellor, for this in particular",
+   "what": "The person in the school whose job is exactly the join between a student's situation and what comes next.",
+   "who": "Every student in a mainstream secondary school has one.",
+   "howToGet": "Ask your school how to book a session. The ECG Centre at MOE also takes appointments, online or by phone.",
+   "note": "Where this app stops, that conversation starts. Nothing on these pages replaces it.",
+   "status": "confirmed",
+   "sourceRef": "moe_ecg"
+  }
+ ]
+}
